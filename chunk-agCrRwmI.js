@@ -1,1 +1,0 @@
-var t=`developer-os:frontier`;function n(e){typeof window<`u`&&window.dispatchEvent(new CustomEvent(`developer-os:frontier`,{detail:e}))}export{t as n,n as t};
